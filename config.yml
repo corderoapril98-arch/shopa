@@ -1,0 +1,5 @@
+# How many inventory slots Bulk Buy fills with one click
+bulk-slots: 9
+
+# Currency format shown in lore / messages
+currency-symbol: "$"

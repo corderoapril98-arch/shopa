@@ -1,0 +1,19 @@
+name: ColvionShop
+version: ${project.version}
+main: com.example.shop.ShopPlugin
+api-version: '1.21'
+depend: [Vault]
+commands:
+  shop:
+    description: Open the shop
+    usage: /shop [section]
+    permission: shop.use
+  shopadmin:
+    description: Shop administration
+    usage: /shopadmin help
+    permission: shop.admin
+permissions:
+  shop.use:
+    default: true
+  shop.admin:
+    default: op
